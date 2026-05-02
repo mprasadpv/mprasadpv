@@ -69,7 +69,6 @@ I thrive on **solving complex problems**, **building clean architectures**, and 
 | **Role** | **Organization** | **Duration** | **Highlights** |
 |----------|----------------|--------------|----------------|
 | **Python with Data Science Intern** | Pyspiders, Mysore | Feb 2026 – May 2026 | • Optimized Python programs using OOP concepts<br>• Queried relational databases with SQL<br>• Built interactive Power BI dashboards for data-driven insights |
-| **Peer Tutor – Java** | Vidyavardhaka College of Engineering | 2024 – Present | • Led weekly Java & OOP workshops for 30+ students<br>• Enhanced problem-solving skills through coding challenges |
 
 ---
 
